@@ -1,0 +1,70 @@
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f2f4f8;
+}
+
+.app {
+  max-width:480px;
+  margin:auto;
+  padding:15px;
+}
+
+h2 {
+  text-align:center;
+}
+
+select, input, button {
+  width:100%;
+  padding:10px;
+  margin:6px 0;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:14px;
+}
+
+button {
+  background:#222;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+button:hover { opacity:0.9; }
+
+.danger { background:#dc3545; }
+
+.summary {
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:8px;
+  margin:15px 0;
+}
+
+.card {
+  padding:12px;
+  border-radius:12px;
+  color:white;
+  text-align:center;
+  font-weight:bold;
+}
+
+.income { background:#28a745; }
+.expense { background:#dc3545; }
+.savings { background:#007bff; }
+
+.transaction {
+  background:white;
+  padding:10px;
+  border-radius:10px;
+  margin:6px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.transaction button {
+  padding:4px 6px;
+  font-size:12px;
+  margin-left:4px;
+}

@@ -1,0 +1,36 @@
+<div class="app">
+
+  <h2>NPR Budget Pro</h2>
+
+  <select id="monthSelect"></select>
+
+  <div class="summary">
+    <div class="card income">Income<br>Rs <span id="income">0</span></div>
+    <div class="card expense">Expense<br>Rs <span id="expense">0</span></div>
+    <div class="card savings">Savings<br>Rs <span id="savings">0</span></div>
+  </div>
+
+  <div class="form">
+    <select id="type">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+
+    <input type="text" id="desc" placeholder="Description">
+    <input type="number" id="amount" placeholder="Amount (NPR)">
+    <input type="hidden" id="editId">
+
+    <button onclick="saveTransaction()">Save</button>
+    <button onclick="resetMonth()" class="danger">Reset Month</button>
+    <button onclick="exportExcel()">Export Excel</button>
+    <button onclick="toggleChart()">Toggle Chart</button>
+  </div>
+
+  <div id="transactionList"></div>
+
+  <canvas id="chart"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
